@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaushik Burkule, Senior Mobile Engineer</title>
+<meta name="description" content="Senior Mobile Engineer with 8+ years in Android architecture, secure identity and apps at scale.">
+<script>let t;try{t=localStorage.getItem('theme')}catch{}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/main.js" defer></script>
+</head>
+<body>
+<div class="w">
+<nav aria-label="Main"><a href="#work">Case studies</a><a href="#experience">Experience</a><a href="#writing">Writing</a><button id="theme" type="button">Toggle theme</button></nav>
+<main>
+<header>
+<img src="assets/profile.webp" width="88" height="88" alt="Portrait of Kaushik Burkule">
+<h1>Kaushik Burkule</h1>
+<div class="head">Senior Mobile Engineer building secure Android systems at scale</div>
+<p>I led Android architecture for T-Life, T-Mobile USA’s app with 10M+ downloads. Across 8+ years in telecom, identity, banking and IoT, my work has centred on modular design, performance and security.</p>
+<div class="actions">
+<a class="btn primary" href="assets/resume.pdf" download="Kaushik_Burkule_Resume.pdf">Download resume</a>
+<a class="btn" href="https://github.com/kaushikburkule">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/kaushikburkule">LinkedIn</a>
+<button id="copy" type="button" data-email="kaushikburkule@gmail.com" aria-live="polite">Copy email</button>
+</div>
+</header>
+
+<section aria-labelledby="m"><h2 id="m">Impact in numbers</h2>
+<div class="metrics">
+<p><b>10M+</b>downloads of T-Life</p>
+<p><b>1.2M+</b>users of a QR banking feature</p>
+<p><b>10K+</b>IoT devices synced in real time</p>
+<p><b>35%</b>lower latency in T-Mobile Fiber</p>
+<p><b>50%</b>faster router model onboarding</p>
+<p><b>Top 1%</b>Distinguished Engineer Award, 2026</p>
+</div></section>
+
+<section id="work"><h2>Case studies</h2>
+<article><h3>Carrier privilege and secure identity</h3><p class="meta">Deutsche Telekom and Orange France, November 2025 to present</p>
+<dl><dt>Problem</dt><dd>Apps need hardware-level security and a standard way to get access tokens and subscriber metadata across European carrier networks.</dd>
+<dt>Architecture</dt><dd>Carrier privileges through ARA-M; GSMA TS.43 workflows; OAuth2 with DPoP and JWT; non-exportable Android Keystore keys; ECDH key exchange; AIDL services for IPC and Chrome Custom Tabs for web sign-in.</dd>
+<!-- Add: <dt>Trade-offs</dt><dd>What you rejected, and what your choice cost.</dd> -->
+<dt>Impact</dt><dd>Automated token retrieval and metadata fetching, with authentication hardened against credential misuse.</dd></dl></article>
+<article><h3>T-Life super app</h3><p class="meta">T-Mobile USA, April 2023 to October 2024</p>
+<dl><dt>Problem</dt><dd>Support a growing base of 10M+ users while shipping features from multiple modules.</dd>
+<dt>Architecture</dt><dd>A scalable app foundation with feature modules (Campaigns and Offers, Home Internet, SyncUP for Kids), CI/CD pipelines and automated testing.</dd>
+<!-- Add Trade-offs here -->
+<dt>Impact</dt><dd>Faster feature rollout, fewer release bugs and quicker deployments.</dd></dl></article>
+<article><h3>T-Mobile Fiber router management</h3><p class="meta">December 2021 to March 2023</p>
+<dl><dt>Problem</dt><dd>Manage routers in real time across diverse networks, and keep adding new router models.</dd>
+<dt>Architecture</dt><dd>An extensible app architecture with real-time monitoring and control, plus API optimisation with backend, QA and design teams.</dd>
+<!-- Add Trade-offs here -->
+<dt>Impact</dt><dd>35% lower latency, 50% faster router onboarding and task completion time cut in half.</dd></dl></article>
+</section>
+
+<section id="experience"><h2>Experience</h2>
+<h3>Senior Mobile Engineer, T-Systems ICT India</h3><p class="meta">December 2021 to present</p>
+<ul><li>Cut tech debt by about half and reduced development time by building reusable UI component libraries.</li>
+<li>Gave 10K+ users real-time electricity tracking by architecting live Energy Usage in the Magenta app.</li>
+<li>Extended network control to 1K+ power users by integrating Home Internet and Gateway features.</li></ul>
+<h3>Mobile Engineer, Siddhatech Technologies</h3><p class="meta">September 2020 to December 2021</p>
+<ul><li>Raised app ratings by 0.4 stars by leading a two-person UI revamp of two Android apps.</li>
+<li>Passed 6 of 6 audits with 100% compliance by building SOAP services inside a restricted network.</li></ul>
+<h3>Junior Mobile Engineer, Pongo Technologies</h3><p class="meta">August 2018 to August 2020</p>
+<ul><li>Cut command delay by 35% across 10K+ devices by standardising device communication flows.</li>
+<li>Reduced IoT latency by 12% by optimising protocols.</li></ul>
+<p class="meta">B.Tech in Computer Engineering, Government College of Engineering, Pune, 2018</p>
+</section>
+
+<section id="writing"><h2>Writing</h2><p class="mute">Technical notes on Android architecture and security are coming soon.</p></section>
+</main>
+<footer class="meta">Kaushik Burkule, Pune, India</footer>
+</div>
+</body>
+</html>
